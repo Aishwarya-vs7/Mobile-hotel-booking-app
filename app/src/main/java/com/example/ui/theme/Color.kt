@@ -1,0 +1,75 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Core Stitch Design System Palette (StayEase)
+val StayPrimary = Color(0xFF005CAB)
+val StayPrimaryContainer = Color(0xFF0075D7)
+val StayOnPrimary = Color(0xFFFFFFFF)
+val StayOnPrimaryContainer = Color(0xFFFEFCFF)
+val StayPrimaryFixed = Color(0xFFD5E3FF)
+val StayPrimaryFixedDim = Color(0xFFA6C8FF)
+val StayOnPrimaryFixed = Color(0xFF001C3B)
+val StayOnPrimaryFixedVariant = Color(0xFF004786)
+
+val StaySecondary = Color(0xFFB52603)
+val StaySecondaryContainer = Color(0xFFFD5835)
+val StayOnSecondary = Color(0xFFFFFFFF)
+val StayOnSecondaryContainer = Color(0xFF570C00)
+val StaySecondaryFixed = Color(0xFFFFDAD2)
+val StaySecondaryFixedDim = Color(0xFFFFB4A3)
+val StayOnSecondaryFixed = Color(0xFF3D0600)
+val StayOnSecondaryFixedVariant = Color(0xFF8C1900)
+
+val StayTertiary = Color(0xFF545C72)
+val StayTertiaryContainer = Color(0xFF6C748B)
+val StayOnTertiary = Color(0xFFFFFFFF)
+val StayOnTertiaryContainer = Color(0xFFFEFCFF)
+val StayTertiaryFixed = Color(0xFFDAE2FD)
+val StayOnTertiaryFixed = Color(0xFF131B2E)
+
+val StaySurface = Color(0xFFF7F9FC)
+val StayBackground = Color(0xFFF7F9FC)
+val StaySurfaceBright = Color(0xFFF7F9FC)
+val StaySurfaceContainerLowest = Color(0xFFFFFFFF)
+val StaySurfaceContainerLow = Color(0xFFF2F4F7)
+val StaySurfaceContainer = Color(0xFFECEEF1)
+val StaySurfaceContainerHigh = Color(0xFFE6E8EB)
+val StaySurfaceContainerHighest = Color(0xFFE0E3E6)
+val StaySurfaceVariant = Color(0xFFE0E3E6)
+val StaySurfaceDim = Color(0xFFD8DADD)
+
+val StayOnSurface = Color(0xFF191C1E)
+val StayOnBackground = Color(0xFF191C1E)
+val StayOnSurfaceVariant = Color(0xFF404754)
+val StayOutline = Color(0xFF707785)
+val StayOutlineVariant = Color(0xFFC0C7D6)
+
+val StayInverseSurface = Color(0xFF2D3133)
+val StayInverseOnSurface = Color(0xFFEFF1F4)
+val StayInversePrimary = Color(0xFFA6C8FF)
+
+val StayError = Color(0xFFBA1A1A)
+val StayErrorContainer = Color(0xFFFFDAD6)
+val StayOnError = Color(0xFFFFFFFF)
+val StayOnErrorContainer = Color(0xFF93000A)
+
+// Semantic Accent Tokens
+val StaySuccess = Color(0xFF1B873F)
+val StaySuccessContainer = Color(0xFFD4F8E8)
+val StayOnSuccess = Color(0xFFFFFFFF)
+val StayOnSuccessContainer = Color(0xFF00210B)
+val StayStarAmber = Color(0xFFF59E0B)
+val StayEmeraldBg = Color(0xFFECFDF5)
+val StayEmeraldBorder = Color(0xFFA7F3D0)
+val StayEmeraldText = Color(0xFF065F46)
+val StayEmeraldIcon = Color(0xFF059669)
+
+// Dark Theme Tokens
+val StayDarkSurface = Color(0xFF111417)
+val StayDarkSurfaceContainerLowest = Color(0xFF191C1E)
+val StayDarkSurfaceContainerLow = Color(0xFF1E2226)
+val StayDarkSurfaceContainer = Color(0xFF252A2E)
+val StayDarkSurfaceContainerHigh = Color(0xFF2D3133)
+val StayDarkOnSurface = Color(0xFFEFF1F4)
+val StayDarkOnSurfaceVariant = Color(0xFFC0C7D6)

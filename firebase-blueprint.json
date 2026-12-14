@@ -1,0 +1,268 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated guest profile and currency/language preferences for StayEase.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "title": {
+          "type": "string",
+          "enum": ["Mr.", "Ms.", "Mrs.", "Dr."],
+          "description": "Guest honorific title."
+        },
+        "fullName": {
+          "type": "string",
+          "description": "Guest full name."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Guest contact email."
+        },
+        "countryCode": {
+          "type": "string",
+          "description": "Phone dialing country code."
+        },
+        "phone": {
+          "type": "string",
+          "description": "Guest mobile phone number."
+        },
+        "currency": {
+          "type": "string",
+          "enum": ["INR", "USD"],
+          "description": "Preferred display currency."
+        },
+        "language": {
+          "type": "string",
+          "description": "Preferred display language code."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on mutation."
+        }
+      },
+      "required": ["userId", "title", "fullName", "email", "countryCode", "phone", "currency", "language", "createdAt", "updatedAt"]
+    },
+    "SavedHotel": {
+      "title": "SavedHotel",
+      "description": "A hotel bookmarked/saved to the user's wishlist.",
+      "type": "object",
+      "properties": {
+        "hotelId": {
+          "type": "string",
+          "description": "Catalog identifier of the saved hotel."
+        },
+        "hotelName": {
+          "type": "string",
+          "description": "Display name of the hotel."
+        },
+        "location": {
+          "type": "string",
+          "description": "Location subtitle of the hotel."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "Primary photo URL of the hotel."
+        },
+        "rating": {
+          "type": "number",
+          "description": "Average guest rating."
+        },
+        "pricePerNightInr": {
+          "type": "integer",
+          "description": "Starting nightly price in INR."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["hotelId", "hotelName", "location", "imageUrl", "rating", "pricePerNightInr", "createdAt", "updatedAt"]
+    },
+    "Booking": {
+      "title": "Booking",
+      "description": "A confirmed, completed, or cancelled hotel reservation owned by the user.",
+      "type": "object",
+      "properties": {
+        "bookingCode": {
+          "type": "string",
+          "description": "Human-readable booking confirmation code such as #SE-849201."
+        },
+        "hotelId": {
+          "type": "string",
+          "description": "Identifier of the booked hotel."
+        },
+        "hotelName": {
+          "type": "string",
+          "description": "Name of the booked hotel."
+        },
+        "location": {
+          "type": "string",
+          "description": "City and region of the hotel."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "Thumbnail photo URL of the hotel."
+        },
+        "roomId": {
+          "type": "string",
+          "description": "Identifier of the selected room."
+        },
+        "roomName": {
+          "type": "string",
+          "description": "Name of the selected room."
+        },
+        "checkInDate": {
+          "type": "string",
+          "description": "Formatted check-in date string."
+        },
+        "checkOutDate": {
+          "type": "string",
+          "description": "Formatted check-out date string."
+        },
+        "nights": {
+          "type": "integer",
+          "description": "Number of nights booked."
+        },
+        "roomsCount": {
+          "type": "integer",
+          "description": "Number of rooms reserved."
+        },
+        "adultsCount": {
+          "type": "integer",
+          "description": "Number of adult guests."
+        },
+        "guestTitle": {
+          "type": "string",
+          "enum": ["Mr.", "Ms.", "Mrs.", "Dr."],
+          "description": "Primary guest title."
+        },
+        "guestFullName": {
+          "type": "string",
+          "description": "Primary guest full name."
+        },
+        "guestEmail": {
+          "type": "string",
+          "format": "email",
+          "description": "Primary guest email for confirmation."
+        },
+        "guestPhone": {
+          "type": "string",
+          "description": "Primary guest full phone number."
+        },
+        "specialRequests": {
+          "type": "array",
+          "description": "List of selected special stay preferences."
+        },
+        "promoCode": {
+          "type": "string",
+          "description": "Applied promotional discount code, or empty string."
+        },
+        "currency": {
+          "type": "string",
+          "enum": ["INR", "USD"],
+          "description": "Currency code for stored amounts."
+        },
+        "basePrice": {
+          "type": "number",
+          "description": "Base room rate before discounts and fees."
+        },
+        "discountAmount": {
+          "type": "number",
+          "description": "Instant promo discount applied."
+        },
+        "taxesAndFees": {
+          "type": "number",
+          "description": "Taxes and service fees."
+        },
+        "resortFee": {
+          "type": "number",
+          "description": "Resort fee."
+        },
+        "totalPayable": {
+          "type": "number",
+          "description": "Final total payable amount."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["UPCOMING", "COMPLETED", "CANCELLED"],
+          "description": "Lifecycle status of the trip booking."
+        },
+        "checkInInstructions": {
+          "type": "string",
+          "description": "Check-in time and ID policy summary."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "bookingCode",
+        "hotelId",
+        "hotelName",
+        "location",
+        "imageUrl",
+        "roomId",
+        "roomName",
+        "checkInDate",
+        "checkOutDate",
+        "nights",
+        "roomsCount",
+        "adultsCount",
+        "guestTitle",
+        "guestFullName",
+        "guestEmail",
+        "guestPhone",
+        "specialRequests",
+        "promoCode",
+        "currency",
+        "basePrice",
+        "discountAmount",
+        "taxesAndFees",
+        "resortFee",
+        "totalPayable",
+        "status",
+        "checkInInstructions",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private per-user profile, contact defaults, and currency preferences."
+    },
+    "/users/{userId}/saved_hotels/{hotelId}": {
+      "schema": { "$ref": "#/entities/SavedHotel" },
+      "description": "Per-user saved wishlist hotels."
+    },
+    "/users/{userId}/bookings/{bookingId}": {
+      "schema": { "$ref": "#/entities/Booking" },
+      "description": "Per-user hotel reservations and trip history."
+    }
+  }
+}
